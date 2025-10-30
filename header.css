@@ -1,0 +1,128 @@
+.header{
+display:flex;
+flex-direction:row;
+height:55px;
+justify-content:space-between;
+background-color:white;
+border-bottom-width: 1px;
+position: fixed;
+top:0px;
+bottom:0px;
+left:0px;
+right:0px;
+border-bottom-width:1px;
+border-bottom-style:solid;
+border-bottom-color: rgb(181, 181, 181);
+z-index:100;
+}
+
+.left-section{
+
+   display:flex;
+  align-items:center;
+  
+
+}
+.hamburger-menu{
+  height:24px;
+  margin-left:24px;
+  margin-right:24px;
+ 
+}
+.youtube-logo{
+ width:90px;
+}
+.middle-section{
+
+  display:flex;
+  flex:1;
+   
+  margin-left:70px;
+  margin-right:35px;
+  align-items:center;
+}
+.search-bar{
+  flex:1;
+  height:36px;
+  padding-left:10px;
+  font-size:16px;
+  border-width:1px;
+  border-style:solid;
+  box-shadow: inset 1px 2px 3px rgba(0,0,0,0.05);
+  border-color:rgb(193,193,193);
+  border-radius:2px;
+  width:0px;
+  
+}
+.search-bar::placeholder{
+  font-size:16px;
+  font-family:arial;
+}
+.search-button{
+  height:39px;
+  width:66px;
+  margin-left:-1px;
+  border-width:1px;
+  border-color:rgb(193, 193, 193);
+  border-style:solid;
+  margin-right:10px;
+}
+.voice-button{
+    height:39px;
+  width:40px;
+  border-radius:20px;
+  border-width:0px;
+  border-style:solid;
+}
+.search-icon{
+  width:25px;
+  margin-top:4px;
+}
+.voice-icon{
+  margin-top:2px;
+  width:24px;
+}
+.right-section{
+  display:flex;
+ flex-shrink: -5;
+  margin-right:24px;
+  align-items: center;
+  width:200px;
+  margin-left:100px;
+  justify-content:space-between;
+}
+.upload-icon{
+  height:24px;
+}
+.apps{
+   height:24px;
+}
+.notifications{
+   height:24px;
+}
+.my-profile{
+   height:32px;
+   border-radius:50%;
+}
+.notifications-icon-container{
+  position: relative;
+}
+.notifications-count{
+  position: absolute;
+  right:-2px;
+  top:-2px;
+  background-color:rgb(200, 0, 0);
+  font-size:12px;
+  padding-left:4px;
+  padding-right:4px;
+  padding-top:2px;
+  color:white;
+  padding-bottom:2px;
+  border-radius:50%;
+}
+.sidebar{
+  height:76px;
+}
+.sidebar:hover{
+  background-color:rgb(214, 214, 214);
+}
